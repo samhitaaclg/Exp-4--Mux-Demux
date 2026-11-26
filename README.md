@@ -88,7 +88,6 @@ endmodule
 
 
 ## Truth Table
-
 ### 2:1 Multiplexer
 
 <img width="573" height="154" alt="image" src="https://github.com/user-attachments/assets/96dd3fa2-7747-402d-b88f-17c11e28fcbb" />
